@@ -1,0 +1,13 @@
+{
+    "name": "sulu-admin-icons-bundle",
+    "version": "1.0.0",
+    "description": "Icon fonts for Sulu Admin",
+    "main": "js/index.js",
+    "license": "MIT",
+    "private": true,
+    "files": [
+        "js/**/*",
+        "css/**/*",
+        "fonts/**/*"
+    ]
+}
